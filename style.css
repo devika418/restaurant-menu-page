@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background-color: #fff8ef;
+    color: #30251e;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    background-color: #6b3025;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 10px;
+}
+
+main {
+    padding: 20px;
+}
+
+#menu h2 {
+    color: #6b3025;
+    text-align: center;
+}
+
+.menu-category h3 {
+    color: #6b3025;
+}
+
+.menu-card {
+    background-color: #ffffff;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #dfcbb8;
+}
+
+.price {
+    color: #a23d22;
+}
+
+#about {
+    background-color: #f3e6d5;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+footer {
+    background-color: #6b3025;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
